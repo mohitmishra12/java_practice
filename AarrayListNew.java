@@ -19,7 +19,9 @@ public class AarrayListNew {
             
             System.out.println("my new arrayalist :" + array );
 
+            
         }
+        
 
     }
 }
